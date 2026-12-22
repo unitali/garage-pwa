@@ -2,6 +2,13 @@
 
 Todas as versões do Unitali Garage, geradas a partir dos commits.
 
+## [0.6.7](https://github.com/unitali/garage-pwa/compare/v0.6.6...v0.6.7) (2026-12-09)
+
+### 🔧 Manutenção
+
+- bump actions/setup-node from 7.1.0 to 7.2.0 ([a5d51fe](https://github.com/unitali/garage-pwa/commit/a5d51fe36bd07a1e77e1cec94e290350e2295c24))
+- bump glob from 14.0.3 to 14.0.7 ([a42d8f9](https://github.com/unitali/garage-pwa/commit/a42d8f94900f5a25492367ea3b6de184fee7f285))
+
 ## [0.6.6](https://github.com/unitali/garage-pwa/compare/v0.6.5...v0.6.6) (2026-11-11)
 
 ### 🔧 Manutenção
